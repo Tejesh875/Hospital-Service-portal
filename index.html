@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="City Hospital Appointment Website">
+
+    <title>City Hospital</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+        }
+
+        header, footer {
+            background-color: lightblue;
+            padding: 15px;
+        }
+
+        section, aside {
+            margin: 20px 0;
+            padding: 15px;
+            border: 1px solid gray;
+        }
+
+        label {
+            display: inline-block;
+            margin-top: 10px;
+        }
+
+        input, select, textarea {
+            display: block;
+            margin-bottom: 10px;
+            padding: 8px;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            display: inline;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin-top: 10px;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus,
+        button:focus,
+        a:focus {
+            outline: 2px solid blue;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>City Hospital</h1>
+
+        <!-- Navigation -->
+        <nav aria-label="Main navigation">
+            <a href="#services">Services</a>
+            <a href="#doctors">Doctors</a>
+            <a href="#appointment">Appointments</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hospital Services -->
+        <section id="services">
+            <h2>Hospital Services</h2>
+
+            <article>
+                <h3>General Medicine</h3>
+                <p>
+                    Comprehensive healthcare services
+                    for patients.
+                </p>
+            </article>
+
+            <article>
+                <h3>Cardiology</h3>
+                <p>
+                    Specialized treatment for
+                    heart-related conditions.
+                </p>
+            </article>
+
+            <article>
+                <h3>Orthopedics</h3>
+                <p>
+                    Diagnosis and treatment of
+                    bone and joint disorders.
+                </p>
+            </article>
+        </section>
+
+        <!-- Doctors -->
+        <section id="doctors">
+            <h2>Our Doctors</h2>
+
+            <article>
+                <h3>Dr. Rajesh Kumar</h3>
+                <p>Cardiologist with 10 years of experience.</p>
+            </article>
+
+            <article>
+                <h3>Dr. Priya Sharma</h3>
+                <p>Orthopedic Specialist.</p>
+            </article>
+        </section>
+
+        <!-- Hospital Timings -->
+        <aside>
+            <h2>Hospital Timings</h2>
+            <p>Monday - Saturday: 9:00 AM to 7:00 PM</p>
+        </aside>
+
+        <!-- Appointment Form -->
+        <section id="appointment">
+            <h2>Patient Appointment Form</h2>
+
+            <form>
+
+                <label for="patientName">
+                    Patient Name:
+                </label>
+
+                <input type="text"
+                       id="patientName"
+                       name="patientName"
+                       required>
+
+                <label for="email">
+                    Email:
+                </label>
+
+                <input type="email"
+                       id="email"
+                       name="email"
+                       required>
+
+                <label for="phone">
+                    Phone Number:
+                </label>
+
+                <input type="tel"
+                       id="phone"
+                       name="phone"
+                       pattern="[0-9]{10}"
+                       title="Enter exactly 10 digits"
+                       required>
+
+                <label for="doctor">
+                    Select Doctor:
+                </label>
+
+                <select id="doctor"
+                        name="doctor"
+                        required>
+
+                    <option value="">
+                        Choose Doctor
+                    </option>
+
+                    <option value="rajesh">
+                        Dr. Rajesh Kumar
+                    </option>
+
+                    <option value="priya">
+                        Dr. Priya Sharma
+                    </option>
+
+                </select>
+
+                <label for="date">
+                    Appointment Date:
+                </label>
+
+                <input type="date"
+                       id="date"
+                       name="date"
+                       required>
+
+                <fieldset>
+                    <legend>
+                        Preferred Consultation Mode:
+                    </legend>
+
+                    <input type="radio"
+                           id="online"
+                           name="mode"
+                           value="online"
+                           required>
+
+                    <label for="online">Online</label>
+
+                    <input type="radio"
+                           id="offline"
+                           name="mode"
+                           value="offline">
+
+                    <label for="offline">Offline</label>
+                </fieldset>
+
+                <label for="symptoms">
+                    Symptoms / Remarks:
+                </label>
+
+                <textarea id="symptoms"
+                          name="symptoms"
+                          rows="4"
+                          cols="40"></textarea>
+
+                <p>
+                    <input type="checkbox"
+                           id="terms"
+                           name="terms"
+                           value="accepted"
+                           required>
+
+                    <label for="terms">
+                        I agree to the hospital policies.
+                    </label>
+                </p>
+
+                <button type="submit">
+                    Book Appointment
+                </button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            &copy; 2026 City Hospital.
+            All Rights Reserved.
+        </p>
+    </footer>
+
+</body>
+</html>
